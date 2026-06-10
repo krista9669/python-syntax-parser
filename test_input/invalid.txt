@@ -1,0 +1,5 @@
+1x = 10
+if x > 5
+for i range(10):
+while :
+def 123abc():
